@@ -2,6 +2,9 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=280&section=header&text=Bandi%20Pavan%20Kumar&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20Enterprise%20Architecture%20%7C%20Cloud%20Solutions&descAlignY=55&descSize=18)
 
+### 🌐 [bandipavankumar.com](https://bandipavankumar.com)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-bandipavankumar.com-6D5BC4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bandipavankumar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bandi-pavan-kumar-a0b580149)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavanbandi003)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bandipavan381@gmail.com)
@@ -13,7 +16,7 @@
 
 ## 🎯 Professional Overview
 
-**Senior Java Full Stack Developer** with **5+ years** of proven expertise architecting and delivering **scalable enterprise applications**, **microservices ecosystems**, and **cloud-native solutions** across **SaaS**, **omnichannel retail**, and **enterprise platforms**. Specialized in building high-performance systems handling **1M+ monthly events** with **event-driven architectures**, **distributed systems**, and **AI-enabled workflows**.
+**Java Full Stack Developer** with **5+ years** of proven expertise architecting and delivering **scalable enterprise applications**, **microservices ecosystems**, and **cloud-native solutions** across **SaaS**, **omnichannel retail**, and **enterprise platforms**. Specialized in building high-performance systems handling **1M+ monthly events** with **event-driven architectures**, **distributed systems**, and **AI-enabled workflows**.
 
 **Core Competencies:**
 - 🏗️ **Enterprise Architecture**: Microservices, RESTful APIs, Event-Driven Systems, Clean Architecture
@@ -308,24 +311,24 @@ erDiagram
 timeline
     title Career Progression & Impact
     section Cisco Systems
-        Jan 2026 : Full Stack Java Developer
+        Jan 2026 - Present : Full Stack Java Developer
                  : Enterprise Services
                  : 32% capacity increase
                  : AI Integration
     section Vinculum Group
-        Jul 2021 : Software Engineer
+        Jul 2021 - Aug 2024 : Full Stack Java Developer
                  : Omnichannel SaaS
                  : 20+ integrations
                  : Mentored 4 interns
     section Cybage Software
-        Jan 2020 : Java Developer
+        Jan 2020 - Jun 2021 : Java Developer
                  : Enterprise Apps
                  : API Integration
                  : Agile Development
     section Education
-        Aug 2024 : MS Information Studies
+        Aug 2024 - May 2026 : MS Information Studies
                  : Trine University
-        Jul 2017 : BS Computer Science
+        Jul 2017 - May 2021 : BS Computer Science
                  : LPU India
 ```
 
@@ -437,4 +440,88 @@ mindmap
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+
+#### ☁️ Cloud, Containers & DevOps
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+
+#### 🤖 AI & Intelligent Applications
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+#### 🧪 Testing, Messaging & Tooling
+
+![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Work
+
+### Eretail Omnichannel Platform &middot; Vinculum Group
+
+An integrated commerce platform linking OMS, WMS, PIM, POS, marketplaces, webstores
+and 3PL systems so retailers see orders, product data, inventory and fulfilment in
+one place. Built the order-reconciliation and exception-handling workflows that
+resolve mismatched orders and inventory discrepancies, and coordinated event-driven
+updates and scheduled reconciliation through Kafka, Spring Batch and Quartz.
+
+`Java` `Spring Boot` `Microservices` `Apache Kafka` `Spring Batch` `Oracle PL/SQL` `AWS` `Docker` `Kubernetes`
+
+### Master Data Management System &middot; Vinculum Group
+
+Centralised master data for product, customer and vendor entities across connected
+enterprise systems. Validation, cleansing, normalisation and governance workflows in
+Oracle DB and PL/SQL raised master-data quality, while ERP, CRM, OMS and PIM were
+integrated over REST APIs to distribute trusted records with auditability and
+exception handling.
+
+`Java` `Spring Boot` `Oracle DB` `PL/SQL` `RESTful APIs` `Data Governance`
+
+> More projects, with write-ups and source links, at
+> **[bandipavankumar.com](https://bandipavankumar.com)**
+
+---
+
+## 🎓 Education & Certifications
+
+| | |
+|---|---|
+| **M.S. in Information Studies** | Trine University, MI, USA &middot; Aug 2024 - May 2026 |
+| **B.S. in Computer Science** | Lovely Professional University, India &middot; Jul 2017 - May 2021 |
+
+**Certifications**
+
+- AWS Certified Developer - Associate &middot; Amazon Web Services
+- Oracle Certified Professional: Java SE 17 Developer (OCP - 1Z0-829)
+- Data Science &middot; Internshala Trainings
+- Data Structures and Algorithms &middot; Udemy
+
+---
+
+## 📫 Get In Touch
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-bandipavankumar.com-6D5BC4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bandipavankumar.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bandi-pavan-kumar-a0b580149)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bandipavan381@gmail.com)
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=120&section=footer)
+
+</div>
