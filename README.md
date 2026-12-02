@@ -2,9 +2,6 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=280&section=header&text=Bandi%20Pavan%20Kumar&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20Enterprise%20Architecture%20%7C%20Cloud%20Solutions&descAlignY=55&descSize=18)
 
-### 🌐 [bandipavankumar.com](https://bandipavankumar.com)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-bandipavankumar.com-6D5BC4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bandipavankumar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bandi-pavan-kumar-a0b580149)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavanbandi003)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bandipavan381@gmail.com)
