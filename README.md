@@ -309,27 +309,16 @@ erDiagram
 
 ```mermaid
 timeline
-    title Career Progression & Impact
-    section Cisco Systems
-        Jan 2026 - Present : Full Stack Java Developer
-                 : Enterprise Services
-                 : 32% capacity increase
-                 : AI Integration
+    title Career Progression
     section Vinculum Group
-        Jul 2021 - Aug 2024 : Full Stack Java Developer
-                 : Omnichannel SaaS
-                 : 20+ integrations
-                 : Mentored 4 interns
-    section Cybage Software
-        Jan 2020 - Jun 2021 : Java Developer
-                 : Enterprise Apps
-                 : API Integration
-                 : Agile Development
-    section Education
-        Aug 2024 - May 2026 : MS Information Studies
-                 : Trine University
-        Jul 2017 - May 2021 : BS Computer Science
-                 : LPU India
+        Jun 2020 - Dec 2020 : Java Developer Intern
+        Jan 2021 - Aug 2024 : Full Stack Java Developer (Software Engineer)
+                            : Built omnichannel retail services and mentored four interns
+    section VSecure Labs (Full Stack Java Developer, Mar 2025 - Present)
+        Mar 2025 - Nov 2026 : Full Stack Java Developer - AI, LetQuickly AI
+                            : Built the Leqa property-management agent
+        Nov 2026 - Present  : Contract Full Stack Java Developer, Bank of America
+                            : Develop authentication services with Java and Spring Boot
 ```
 
 ---
@@ -473,7 +462,15 @@ mindmap
 
 ## 🚀 Featured Work
 
-### Eretail Omnichannel Platform &middot; Vinculum Group
+### Bank of America · VSecure Labs client engagement
+
+I develop Java 17 and Spring Boot services for enterprise authentication. My work includes implementing authorization controls, testing REST APIs, and troubleshooting production issues using application logs.
+
+### LetQuickly AI · Leqa Agent · VSecure Labs
+
+I built Leqa, a property-management agent that helps teams triage maintenance requests, coordinate vendors, and handle payment and accounting tasks. I connected Claude and OpenAI to enterprise records through retrieval-augmented generation and vector search. Human approvals and audit logs make it possible to review what the agent did and who authorized it.
+
+### eRetail Omnichannel Platform &middot; Vinculum Group
 
 An integrated commerce platform linking OMS, WMS, PIM, POS, marketplaces, webstores
 and 3PL systems so retailers see orders, product data, inventory and fulfilment in
@@ -507,10 +504,9 @@ exception handling.
 
 **Certifications**
 
-- AWS Certified Developer - Associate &middot; Amazon Web Services
+- Databricks Certified Generative AI Engineer Associate
+- AWS Certified Developer - Associate
 - Oracle Certified Professional: Java SE 17 Developer (OCP - 1Z0-829)
-- Data Science &middot; Internshala Trainings
-- Data Structures and Algorithms &middot; Udemy
 
 ---
 
